@@ -45,14 +45,17 @@ If any guard gets transferred to somewhere else then there is an option to delet
 System Design of Prison Management System:
 Now this prison management system is designed in such a way that it takes fewer resources to work properly.
 
-It has its own sort of minimum requirements that we need to take care of:
+### It has its own sort of minimum requirements that we need to take care of:
 
 The system needs a minimum of 2 GB of ram to run all the features smoothly and suddenly.
+
 It needs a minimum 1.3 GHz processor to rum smooth as less than that may create problems.
+
 The system needs to be operated by some authorized person as wrong hands can make it irresponsible.
+
 Rest is all up to the user’s usage will care for hardware.
+
 For security Antivirus is recommended.
-The system is made properly and all the testing is done as per the requirements. So, the rest of the things depend upon the the-the user and no one can harm the data or the software if the proper care is done.
 
 ## Er Diagram of Prison Management System:
 
