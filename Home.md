@@ -8,30 +8,35 @@ This system has the-the capability to maintain an infinite number of records. It
 
 There is no option to delete a prisoner’s record because it may be required later by the government to know any details about the person and can help in the tracking of the prisoner. Moving on Further we will see the designing of the system and attributes of it on the principles of which our system does work properly.
 
-Modules of Prison Management System
+### Modules of Prison Management System
 Our system has two main interfaces one for the admin panel and the other is for the User which is jailor.
 
 Along with these, we have other interfaces which can be discussed as below:
 
-Registration:
+### Registration:
+
 Users’ data need to be registered in the prison management system so as to use the system and add the prisoner’s details, change the guard’s duty shift, etc. If the user(jailor) is not registered in the the-the prison management system, he/she cannot do any task with it like writing FIRs, adding prisoner crime and punishment details, etc.
 
-Login:
+### Login:
+
 After registration one can log in to the system as the operator of the system on the behalf of the user. After this, he has the other user interfaces available for further actions.
 
-Writing FIR:
+### Writing FIR:
+
 The first option that is provided in the prison management system is writing FIR. We all know FIR is First Information Report. All FIRs have unique complaint numbers, dates, times, and locations. A similar interface is provided for writing FIR in this system. FIR written cannot be lost and fast actions can be taken on the basis of it as it will be uploaded on server and others can see it.
 
 In this system, FIR has all the options that are in the old handwritten system but is more secure as no changes can be made once the FIR is submitted and only the authorized users can see it.
 
-Adding Prisoner:
+### Adding Prisoner:
+
 The second option that is given in this is one of the most important that is adding prisoners. As soon as the court declares that the victim is found guilty and tells his or her punishment and in which prison the victim must be kept, the prisoner will be sent to the same prison as told by the court and all the details of the criminal like name, address, age, criminal number, crime and the punishment all can be updated in the prison management system,
 
 Then later these details can be used further and there is no option to delete the prisoner’s data so once the prisoner is added to the database, no one can delete the data of the criminal and it will be helpful as papers can get lost or can be theft but, in this case, information cannot be lost and there is no use of theft this data as no changes can be made in the database.
 
 Prisoners’ data cannot be lost because the backup of the database is there and the backup gets updated as soon as the changes are made into the database.
 
-Adding and Deleting Guards:
+### Adding and Deleting Guards:
+
 The third important feature that is provided by this system is adding and deleting the details about the guards of the prison.
 As we know that the government keeps transferring the people for security reasons so it is important to know about the details of the guards in the particular prison.
 Therefore, an option is provided to the user to add the guards if any new guard gets transferred and to delete the guard details if the guard gets transferred somewhere else.
@@ -49,87 +54,111 @@ Rest is all up to the user’s usage will care for hardware.
 For security Antivirus is recommended.
 The system is made properly and all the testing is done as per the requirements. So, the rest of the things depend upon the the-the user and no one can harm the data or the software if the proper care is done.
 
-Er Diagram of Prison Management System:
-Entity User:
+## Er Diagram of Prison Management System:
+
+### Entity User:
+
 Can be performed only if the the-the user is authenticated. After the user has registered and is verified by the admin then the user can perform all the tasks on it.
 
 Some of the features of the user are as follows:
 
-Primary key User-id:
+### Primary key User-id:
+
 The user id is system generated and unique, which can be referenced in any other entity. This mostly for recognizing it in a unique way anywhere in the program.
 
-Username:
+### Username:
+
 Username is taken from the user and fed into this it is properly validated so that no mistake happens.
 
-Number:
+### Number:
+
 The phone number is taken here to keep the member updated and the confirmation of the event is also managed through this method.
 
-Email:
+### Email:
+
 Email is taken to make members aware of new offers new events and for future reference, it is also relevant. Password: Password is required to login into the system and the password must contain a special character, a numeric character, and an uppercase letter.
 
-Entity Admin:
+### Entity Admin:
+
 Admin is only a single user who can verify the user who is trying to register on this prison management system. If the admin verifies the user, then only the user can see the details and can make changes according to the given privileges. No other user can register as admin as there is only one account for admin.
 
-Entity Prisoner:
+### Entity Prisoner:
+
 The prisoner is the criminal who is found guilty and is in the prison for his crime. A prisoner cannot do any change in this software as there are no privileges given to them and their information can only be seen only by the authentic user.
 
 It has following attributes:
 
-Primary key prisoner-id:
+### Primary key prisoner-id:
+
 As we all know that all the prisoners in prison have a unique criminal number so that is used here as a primary key.
 
-Address:
+### Address:
+
 As the prisoner is a criminal so for the record there must be a prisoner’s address so that if the criminal is required after completing his punishment period in prison, then he or she can be found at the address.
 
-Name:
+### Name:
+
 Name of the prisoner is important as it is easy to found a person in case it is required.
 
-Crime:
+### Crime:
+
 The user must know which prisoner is there and for which crime. So, the user can check it in the database whenever he wants and about whoever he wants.
 
-Punishment:
+### Punishment:
+
 As the user must know about the crime, he or she must also know about the punishment period and the type of punishment of the prisoner. So, an entity punishment is provided to know about the punishment of the prisoners.
 
-Entity Guard:
+### Entity Guard:
+
 Guards are the one who keeps the surveillance over the prisoners. Guards’ shifts are changed and their prison duty and duty hours are also changed. So, it is also important to know about the guards of a particular prison and the duty shift they have, and their other details.
 
 Other attributes of entity guard are as follows:
 
-Name:
+### Name:
+
 The user must know the names of the guards who are on duty in the same prison.
 
-Address:
+### Address:
+
 If a guard gets hurt on the duty and in case his family needs to be known about that then the guard’s address and the phone number are required.
 
-Shift:
+### Shift:
+
 The user must know about the shift of the guards so that all the guards do their duty well.
 
-Duty Hours:
+### Duty Hours:
+
 Duty hours of the guards keep getting changed and it must be updated into the prison management system.
 
-Use Case Diagram of Prison Management System:
+## Use Case Diagram of Prison Management System:
+
 In this use case, as you can see, we have our system as a box and the users who use our system are of the kind of outside the box but related to the system.
 
 There are two kinds of users one is admin and the other is user type:
 
-Users:
+### Users:
+
 There is only a single type of user which is present here in this system. This user has all the privileges but it cannot register itself on this system as the admin needs to verify the registering user. After the admin verifies the user only when he is eligible to use the the-the system and after that, it has all the privileges.
 
 Attributes given to the user are:
 
-Writing FIR:
+### Writing FIR:
+
 The user can write FIR and can save it. The saved FIR can be seen only by the valid users.
 
-Prisoner:
+### Prisoner:
+
 In this attribute or column, the user can add the details about the prisoners and there is no option to delete prisoner data once it is added to the prison management system.
 
-Guards:
+### Guards:
+
 His entity being about the details of the guards who are on duty and all other details of them.
 
-Admin panel:
+### Admin panel:
+
 There can be only one account of admin. Admin can add the users. When a user tries to register on the prison management system then the request goes to admin and if the admin verifies only then the user can register itself on it.
 
-Other privileges that admin has been explained below:
+### Other privileges that admin has been explained below:
 
 He can log in through his id and password. The password is made very secure so that no person can guess and make it difficult for hackers to crack.
 He has access to a profile of his own and he can search for detail of other Users and can see the detail him.
@@ -146,16 +175,20 @@ Few of its functional requirements are as given below: –
 User data should be fed into the system:
 This system is doing that properly in user entity.
 
-The user can add the prisoners:
+### The user can add the prisoners:
+
 Users are able to add prisoners, which is they are doing with this system.
 
-Writing FIR:
+### Writing FIR:
+
 The user can write the FIR and other complaint reports that the user came to know about.
 
-Able to add and delete guards:
+### Able to add and delete guards:
+
 The user can add the guards and their details and if required he or she can also delete the details of guards of prison.
 
-Non-Functional Requirements of Prison Management System: –
+### Non-Functional Requirements of Prison Management System: –
+
 Non-functional necessities square measure the other demand than practical necessities. These square measures the necessities that specify criteria which will be wont to choose the operation of a system, instead of specific behaviors. Non-functional necessities square measure within the style of “system shall be “, associate degree overall property of the system as a full or of a specific facet and not a particular operation.
 
 The system’s overall properties remarkably mark the distinction between whether or not the event project has succeeded or unsuccessful.
@@ -172,23 +205,23 @@ Everything should be made distinctive by using the color combination such that e
 
 Unlike ancient style wherever the goal is to form the thing or application physically enticing, the goal of interface style is to form the user’s interaction expertise as straightforward and intuitive as attainable – what’s typically known as user-centered style. Where smart graphic/industrial style is daring and eye-catching, smart interface style is commonly delicate and invisible.
 
-Keep things simple and consistent: –
+### Keep things simple and consistent: –
+
 Simple and Harmonic way making UI is very intuitive and needs to followed.
 
-Make good use of typography: –
+### Make good use of typography: –
+
 The typography is taken care very strictly as the need of the system.
 
-Use color and contrast properly: –
+### Use color and contrast properly: –
+
 Color combo of lite and dark is good way emphasis and done well in this system.
 
-Consider feedback messages: –
+### Consider feedback messages: –
+
 The feedback form is a very good way taking feedback of forms and improving the system.
 
-Simplified forms: –
+### Simplified forms: –
+
 The form is made simple to fill with the clean user interface.
 
-Prison Management System Project Documentation
-Conclusion of Prison Management System
-So, the outcome of all the-the hard work did for the prison management system is here. It is software that helps the user to work with the prisons easily. This software reduces the amount of manual data entry and gives greater efficiency. The User Interface of it is very friendly and can be easily used by anyone.
-
-It also decreases the amount of time taken to write FIR details and other modules. In the end, we can say that this software is performing all the tasks accurately and is doing the work for which it is made.
